@@ -12,3 +12,6 @@ Teste navegação, animações e formulário em desktop e celular; confirme rece
 
 ## Versão 6.2
 Três páginas individuais de projetos; infraestrutura e suporte são conceitos ilustrativos, não trabalhos executados.
+
+## Versão 6.5
+Catálogo em produtos.html. Para adicionar um produto, duplique o card e ajuste o link, texto e arte; inclua a nova URL no sitemap.
