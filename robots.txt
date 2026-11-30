@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://koody.com.br/sitemap.xml

@@ -1,0 +1,14 @@
+# Koody 6.1 — Launch Experience
+
+Publique os arquivos da raiz no GitHub Pages (branch main, pasta /root). Preserve CNAME e .nojekyll. Configure o domínio koody.com.br e DNS no provedor conforme as instruções oficiais do GitHub Pages; habilite HTTPS quando disponível.
+
+## Atendimento
+WhatsApp: +55 11 94765-7045. E-mail: suporte@koody.com.br. Segunda a sábado, 9h às 17h. Presencial e remoto, sem delimitação geográfica informada.
+
+O formulário prepara uma mensagem e abre o WhatsApp; o visitante confirma o envio. Não existe servidor de formulário nem envio automático por e-mail. O e-mail é um link mailto. Revise o tratamento de dados e o aviso de privacidade antes da publicação. Não foram incluídas redes sociais.
+
+## Antes de lançar
+Teste navegação, animações e formulário em desktop e celular; confirme recebimento no WhatsApp e e-mail; confirme região presencial; revise projetos demonstrativos. Após publicar, envie https://koody.com.br/sitemap.xml ao Google Search Console. Indexação não é garantida.
+
+## Versão 6.2
+Três páginas individuais de projetos; infraestrutura e suporte são conceitos ilustrativos, não trabalhos executados.
