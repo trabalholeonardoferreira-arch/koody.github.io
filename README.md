@@ -15,3 +15,6 @@ Três páginas individuais de projetos; infraestrutura e suporte são conceitos 
 
 ## Versão 6.5
 Catálogo em produtos.html. Para adicionar um produto, duplique o card e ajuste o link, texto e arte; inclua a nova URL no sitemap.
+
+## 6.7
+Docs e QR funcionam localmente. Docs usa impressão do navegador para PDF. QR usa biblioteca MIT local. Agenda redireciona ao catálogo.
