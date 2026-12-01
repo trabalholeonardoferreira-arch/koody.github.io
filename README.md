@@ -18,3 +18,6 @@ Catálogo em produtos.html. Para adicionar um produto, duplique o card e ajuste 
 
 ## 6.7
 Docs e QR funcionam localmente. Docs usa impressão do navegador para PDF. QR usa biblioteca MIT local. Agenda redireciona ao catálogo.
+
+## 6.8 — Template Showcase
+Catálogo em modelos.html, acessível por web.html e projetos.html. Para adicionar modelos, duplique um article.model, ajuste categoria, URL, título e mensagem WhatsApp. Prévias incorporam os sites externos; os links diretos continuam disponíveis se a incorporação falhar.
