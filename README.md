@@ -21,3 +21,6 @@ Docs e QR funcionam localmente. Docs usa impressão do navegador para PDF. QR us
 
 ## 6.8 — Template Showcase
 Catálogo em modelos.html, acessível por web.html e projetos.html. Para adicionar modelos, duplique um article.model, ajuste categoria, URL, título e mensagem WhatsApp. Prévias incorporam os sites externos; os links diretos continuam disponíveis se a incorporação falhar.
+
+## 7.0 Fluid Experience
+Rolagem de mouse com interpolação temporal local, sem CDN. Trackpad de pequenos deltas, toque, controles internos e movimento reduzido preservam comportamento nativo. Transições entre páginas via View Transition API em navegadores compatíveis.

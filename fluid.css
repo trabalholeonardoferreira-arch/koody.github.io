@@ -1,0 +1,2 @@
+html.fluid-active{scroll-behavior:auto!important}
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root){animation:100ms ease-out both koody-out}::view-transition-new(root){animation:180ms ease-out both koody-in}@keyframes koody-out{to{opacity:0}}@keyframes koody-in{from{opacity:0}to{opacity:1}}}
