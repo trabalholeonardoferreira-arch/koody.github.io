@@ -24,3 +24,6 @@ Catálogo em modelos.html, acessível por web.html e projetos.html. Para adicion
 
 ## 7.0 Fluid Experience
 Rolagem de mouse com interpolação temporal local, sem CDN. Trackpad de pequenos deltas, toque, controles internos e movimento reduzido preservam comportamento nativo. Transições entre páginas via View Transition API em navegadores compatíveis.
+
+## 7.1
+- Oito modelos: Lunara e Maison Belle adicionados, filtro Comércio e CTA final em Projetos.
